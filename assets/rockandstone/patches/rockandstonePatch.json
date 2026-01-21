@@ -1,0 +1,43 @@
+[
+    {
+        "file": "game:itemtypes/resource/stone",
+        "op": "addmerge",
+        "path": "/combustiblePropsByType",
+        "value": {
+            "@stone-(claystone|sandstone|shale|limestone|tuff|halite|chalk|bauxite|phyllite)": {
+                "meltingPoint": 962,
+                "meltingDuration": 10,
+                "smeltedRatio": 9,
+                "requiresContainer": false,
+                "smeltedStack": {"type": "block", "code": "rock-{rock}"}
+            },
+            "@stone-(chert|obsidian|scoria|suevite)": {
+                "meltingPoint": 1086,
+                "meltingDuration": 12,
+                "smeltedRatio": 9,
+                "requiresContainer": false,
+                "smeltedStack": {"type": "block", "code": "rock-{rock}"}
+            },
+            "@stone-(conglomerate|andesite|granite|basalt|peridotite|kimberlite)": {
+                "meltingPoint": 1269,
+                "meltingDuration": 15,
+                "smeltedRatio": 9,
+                "requiresContainer": false,
+                "smeltedStack": {"type": "block", "code": "rock-{rock}"}
+            },
+            "@stone-(slate|whitemarble|redmarble|greenmarble)": {
+                "meltingPoint": 1435,
+                "meltingDuration": 20,
+                "smeltedRatio": 18,
+                "requiresContainer": false,
+                "smeltedStack": {"type": "block", "code": "rock-{rock}", "stacksize": 2}
+            }
+        }
+    },
+    {
+        "file": "game:itemtypes/resource/stone",
+        "op": "addmerge",
+        "path": "/maxstacksize",
+        "value": 128
+    }
+]

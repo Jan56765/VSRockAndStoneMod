@@ -1,0 +1,12 @@
+{
+    "type": "content",
+    "modid": "rockandstone",
+    "name": "Rock and Stone!",
+    "authors": ["Jan5676"],
+    "description": "Turn your rocks (cool) into stones (even cooler!)",
+    "version": "1.21.0",
+    "side": "server",
+    "requiredOnClient": false,
+    "requiredOnServer": true,
+    "dependencies": {"game": "1.21.0"}
+}
